@@ -1,4 +1,4 @@
-# Data snapshot 2026-12-08 14:44 EST
+# Data snapshot 2026-12-08 15:18 EST
 
 Machine-generated. Numbers here are the only numbers the letter may use.
 
@@ -8,29 +8,29 @@ Status: LIVE = a trade within the last 60 min (free feeds are typically ~10-15 m
 
 | Row | Value | Data time (ET) | Status | Change vs prior close | z | Flag | Source |
 |---|---|---|---|---|---|---|---|
-| US 2-year yield | 4.813 | 12-08 14:43 | **LIVE (~1 min old)** | +1.70 bp | 0.26 |  | cnbc:US2Y (unofficial feed) |
-| US 10-year yield | 4.994 | 12-08 14:43 | **LIVE (~0 min old)** | -1.00 bp | -0.16 |  | cnbc:US10Y (unofficial feed) |
-| 2s10s spread (10Y minus 2Y) | 0.181 | 12-08 14:43 | **LIVE (~1 min old)** | -2.70 bp | -0.90 |  | calc: cnbc:US10Y minus cnbc:US2Y (unofficial feed) |
+| US 2-year yield | 4.826 | 12-08 15:18 | **LIVE (~0 min old)** | +3.00 bp | 0.46 |  | cnbc:US2Y (unofficial feed) |
+| US 10-year yield | 5.012 | 12-08 15:16 | **LIVE (~1 min old)** | +0.80 bp | 0.13 |  | cnbc:US10Y (unofficial feed) |
+| 2s10s spread (10Y minus 2Y) | 0.186 | 12-08 15:16 | **LIVE (~1 min old)** | -2.20 bp | -0.73 |  | calc: cnbc:US10Y minus cnbc:US2Y (unofficial feed) |
 | 10-year real yield (TIPS) | 2.900 | 12-04 close | official value for 2026-12-04 (not live) | -5.00 bp (vs 2026-12-03) | -0.96 |  | fred:DFII10 |
 | 10-year breakeven inflation | 2.120 | 12-07 close | official value for 2026-12-07 (not live) | +1.00 bp (vs 2026-12-04) | 0.44 |  | fred:T10YIE |
 | SOFR | 3.910 | 12-07 close | official value for 2026-12-07 (not live) | +0.00 bp (vs 2026-12-04) | 0.00 |  | nyfed:SOFR |
-| 3M SOFR futures implied rate (front) | FAILED | | | | | | yahoo:SR3=F -> no prior close before the current session (9.0s) |
-| US dollar index (DXY) | 104.731 | 12-08 14:34 | **LIVE (~10 min old)** | +0.09 % (vs 2026-12-07) | 0.28 |  | yahoo:DX-Y.NYB (unofficial feed) |
-| USD/JPY | 160.762 | 12-08 14:44 | **LIVE (~0 min old)** | +0.01 % (vs 2026-12-07) | 0.04 |  | yahoo:JPY=X (unofficial feed) |
-| EUR/USD | 1.087 | 12-08 14:44 | **LIVE (~0 min old)** | +0.43 % (vs 2026-12-07) | 1.36 |  | yahoo:EURUSD=X (unofficial feed) |
+| 3M SOFR futures implied rate (front) | FAILED | | | | | | yahoo:SR3=F -> no prior close before the current session (10.6s) |
+| US dollar index (DXY) | 104.723 | 12-08 15:08 | **LIVE (~10 min old)** | +0.08 % (vs 2026-12-07) | 0.25 |  | yahoo:DX-Y.NYB (unofficial feed) |
+| USD/JPY | 160.789 | 12-08 15:18 | **LIVE (~0 min old)** | +0.03 % (vs 2026-12-07) | 0.10 |  | yahoo:JPY=X (unofficial feed) |
+| EUR/USD | 1.087 | 12-08 15:18 | **LIVE (~0 min old)** | +0.44 % (vs 2026-12-07) | 1.40 |  | yahoo:EURUSD=X (unofficial feed) |
 | Broad trade-weighted dollar | 124.589 | 12-04 close | official value for 2026-12-04 (not live) | -0.02 % (vs 2026-12-03) | -0.09 |  | fred:DTWEXBGS |
-| S&P 500 futures (ES) | 7,252.000 | 12-08 14:34 | **LIVE (~10 min old)** | +0.29 % (vs 2026-12-07) | 0.19 |  | yahoo:ES=F (unofficial feed) |
-| Nasdaq 100 futures (NQ) | 26,650.500 | 12-08 14:34 | **LIVE (~10 min old)** | +0.60 % (vs 2026-12-07) | 0.25 |  | yahoo:NQ=F (unofficial feed) |
-| Russell 2000 futures (RTY) | 2,716.700 | 12-08 14:34 | **LIVE (~10 min old)** | -0.45 % (vs 2026-12-07) | -0.31 |  | yahoo:RTY=F (unofficial feed) |
-| S&P 500 index (cash) | 7,251.730 | 12-08 14:44 | **LIVE (~0 min old)** | +0.40 % (vs 2026-12-07) | 0.26 |  | yahoo:^GSPC (unofficial feed) |
-| Nasdaq 100 index (cash) | 26,657.975 | 12-08 14:44 | **LIVE (~0 min old)** | +0.77 % (vs 2026-12-07) | 0.32 |  | yahoo:^NDX (unofficial feed) |
-| Russell 2000 index (cash) | 2,715.548 | 12-08 14:29 | **LIVE (~15 min old)** | -0.36 % (vs 2026-12-07) | -0.24 |  | yahoo:^RUT (unofficial feed) |
-| VIX (spot) | 21.630 | 12-08 14:29 | **LIVE (~15 min old)** | -1.63 pts (vs 2026-12-07) | -0.50 |  | yahoo:^VIX (unofficial feed) |
-| VIX futures (front month) | FAILED | | | | | | yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (7.3s) |
-| WTI crude | 82.330 | 12-08 14:34 | **LIVE (~10 min old)** | +0.91 % (vs 2026-12-07) | 0.33 |  | yahoo:CL=F (unofficial feed) |
-| Brent crude | 90.790 | 12-08 14:34 | **LIVE (~10 min old)** | +1.00 % (vs 2026-12-07) | 0.37 |  | yahoo:BZ=F (unofficial feed) |
-| Gold | 3,794.300 | 12-08 14:34 | **LIVE (~10 min old)** | +0.25 % (vs 2026-12-07) | 0.13 |  | yahoo:GC=F (unofficial feed) |
-| Copper | 5.579 | 12-08 14:34 | **LIVE (~10 min old)** | +2.00 % (vs 2026-12-07) | 1.01 |  | yahoo:HG=F (unofficial feed) |
+| S&P 500 futures (ES) | 7,270.500 | 12-08 15:08 | **LIVE (~10 min old)** | +0.54 % (vs 2026-12-07) | 0.35 |  | yahoo:ES=F (unofficial feed) |
+| Nasdaq 100 futures (NQ) | 26,733.500 | 12-08 15:08 | **LIVE (~10 min old)** | +0.92 % (vs 2026-12-07) | 0.39 |  | yahoo:NQ=F (unofficial feed) |
+| Russell 2000 futures (RTY) | 2,722.200 | 12-08 15:08 | **LIVE (~10 min old)** | -0.25 % (vs 2026-12-07) | -0.17 |  | yahoo:RTY=F (unofficial feed) |
+| S&P 500 index (cash) | 7,259.830 | 12-08 15:18 | **LIVE (~0 min old)** | +0.52 % (vs 2026-12-07) | 0.33 |  | yahoo:^GSPC (unofficial feed) |
+| Nasdaq 100 index (cash) | 26,700.682 | 12-08 15:18 | **LIVE (~0 min old)** | +0.93 % (vs 2026-12-07) | 0.39 |  | yahoo:^NDX (unofficial feed) |
+| Russell 2000 index (cash) | 2,717.627 | 12-08 15:03 | **LIVE (~15 min old)** | -0.28 % (vs 2026-12-07) | -0.19 |  | yahoo:^RUT (unofficial feed) |
+| VIX (spot) | 21.670 | 12-08 15:03 | **LIVE (~15 min old)** | -1.59 pts (vs 2026-12-07) | -0.49 |  | yahoo:^VIX (unofficial feed) |
+| VIX futures (front month) | FAILED | | | | | | yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (8.8s) |
+| WTI crude | 82.040 | 12-08 15:08 | **LIVE (~10 min old)** | +0.55 % (vs 2026-12-07) | 0.20 |  | yahoo:CL=F (unofficial feed) |
+| Brent crude | 90.540 | 12-08 15:08 | **LIVE (~10 min old)** | +0.72 % (vs 2026-12-07) | 0.27 |  | yahoo:BZ=F (unofficial feed) |
+| Gold | 3,789.600 | 12-08 15:08 | **LIVE (~10 min old)** | +0.13 % (vs 2026-12-07) | 0.07 |  | yahoo:GC=F (unofficial feed) |
+| Copper | 5.584 | 12-08 15:08 | **LIVE (~10 min old)** | +2.10 % (vs 2026-12-07) | 1.06 |  | yahoo:HG=F (unofficial feed) |
 
 ## Row notes
 
@@ -59,17 +59,17 @@ Status: LIVE = a trade within the last 60 min (free feeds are typically ~10-15 m
 
 ## Crypto
 
-**BTC**: price 47,628.87, 24h -0.03%, z -0.01
-- kraken: funding (raw, units unverified) 0.29138891663698413, OI 2249.2546, OI change vs prior snapshot 0.24%
-- hyperliquid: funding (raw, units unverified) 0.0000045656, OI 46627.67506, OI change vs prior snapshot -0.12%
+**BTC**: price 47,732.04, 24h 0.16%, z 0.03
+- kraken: funding (raw, units unverified) -0.014881769568, OI 2256.6772, OI change vs prior snapshot 0.33%
+- hyperliquid: funding (raw, units unverified) 0.0000045918, OI 46562.67272, OI change vs prior snapshot -0.14%
 
-**ETH**: price 1,437.97, 24h -1.11%, z -0.26
-- kraken: funding (raw, units unverified) -0.004972409985832854, OI 25461.173, OI change vs prior snapshot 0.27%
-- hyperliquid: funding (raw, units unverified) 0.0000125, OI 777784.7791999994, OI change vs prior snapshot -0.09%
+**ETH**: price 1,437.81, 24h -1.26%, z -0.29
+- kraken: funding (raw, units unverified) -0.014177954729333812, OI 25396.156, OI change vs prior snapshot -0.26%
+- hyperliquid: funding (raw, units unverified) 0.0000125, OI 778398.4457999998, OI change vs prior snapshot 0.08%
 
 
 ## Source errors
 
-- yahoo:SR3=F -> no prior close before the current session (9.0s)
+- yahoo:SR3=F -> no prior close before the current session (10.6s)
 - cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.2s)
-- yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (7.3s)
+- yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (8.8s)
