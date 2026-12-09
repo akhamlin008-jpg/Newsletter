@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-09T22:18:07+00:00",
-  "generated_et": "2026-12-09 17:18 EST",
+  "generated_utc": "2026-12-09T22:43:48+00:00",
+  "generated_et": "2026-12-09 17:43 EST",
   "parameters": {
     "ewma_lambda": 0.94,
     "floor_fraction": 0.5,
@@ -16,7 +16,7 @@
       "source": "cnbc:US2Y",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~13 min old)",
+      "status_label": "LIVE (~39 min old)",
       "value": 4.803,
       "value_time_et": "2026-12-09T17:05-05:00",
       "basis": "last trade",
@@ -29,7 +29,7 @@
       "z": -0.34,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 1.3,
+      "fetch_seconds": 0.7,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -41,7 +41,7 @@
       "source": "cnbc:US10Y",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~13 min old)",
+      "status_label": "LIVE (~39 min old)",
       "value": 4.963,
       "value_time_et": "2026-12-09T17:05-05:00",
       "basis": "last trade",
@@ -54,7 +54,7 @@
       "z": -0.77,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 1.3,
+      "fetch_seconds": 0.5,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -66,7 +66,7 @@
       "source": "calc: cnbc:US10Y minus cnbc:US2Y",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~13 min old)",
+      "status_label": "LIVE (~39 min old)",
       "value": 0.16,
       "value_time_et": "2026-12-09T17:05-05:00",
       "basis": "calculated",
@@ -101,7 +101,7 @@
       "z": -0.2,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 0.3,
+      "fetch_seconds": 0.2,
       "failed_sources": [],
       "other_sources_checked": [],
       "note": "official end-of-day series, published with a lag; no free live source"
@@ -126,7 +126,7 @@
       "z": -0.92,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 0.4,
+      "fetch_seconds": 0.3,
       "failed_sources": [],
       "other_sources_checked": [],
       "note": "official end-of-day series, published with a lag; no free live source"
@@ -164,7 +164,7 @@
       "group": "rates",
       "status": "failed",
       "failed_sources": [
-        "yahoo:SR3=F -> no prior close before the current session (8.9s)"
+        "yahoo:SR3=F -> no prior close before the current session (13.1s)"
       ],
       "flag": false,
       "note": "100 minus futures price; forward-looking proxy for SOFR"
@@ -176,20 +176,20 @@
       "source": "yahoo:DX-Y.NYB",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~10 min old)",
-      "value": 104.581001,
-      "value_time_et": "2026-12-09T17:08-05:00",
+      "status_label": "LIVE (~11 min old)",
+      "value": 104.573997,
+      "value_time_et": "2026-12-09T17:33-05:00",
       "basis": "last trade",
       "prev_value": 104.739998,
       "prev_date": "2026-12-08",
-      "change": -0.1518,
+      "change": -0.1585,
       "change_unit": "%",
       "ewma_sigma": 0.3039,
       "floor_sigma": 0.165,
-      "z": -0.5,
+      "z": -0.52,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 9.3,
+      "fetch_seconds": 10.0,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -201,20 +201,20 @@
       "source": "yahoo:JPY=X",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~0 min old)",
-      "value": 160.994003,
-      "value_time_et": "2026-12-09T17:18-05:00",
+      "status_label": "LIVE (~1 min old)",
+      "value": 160.966003,
+      "value_time_et": "2026-12-09T17:43-05:00",
       "basis": "last trade",
       "prev_value": 160.332001,
       "prev_date": "2026-12-08",
-      "change": 0.4129,
+      "change": 0.3954,
       "change_unit": "%",
       "ewma_sigma": 0.3105,
       "floor_sigma": 0.2372,
-      "z": 1.33,
+      "z": 1.27,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 9.8,
+      "fetch_seconds": 9.2,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -226,20 +226,20 @@
       "source": "yahoo:EURUSD=X",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~0 min old)",
-      "value": 1.088613,
-      "value_time_et": "2026-12-09T17:18-05:00",
+      "status_label": "LIVE (~1 min old)",
+      "value": 1.089443,
+      "value_time_et": "2026-12-09T17:43-05:00",
       "basis": "last trade",
       "prev_value": 1.087146,
       "prev_date": "2026-12-08",
-      "change": 0.135,
+      "change": 0.2113,
       "change_unit": "%",
       "ewma_sigma": 0.3274,
       "floor_sigma": 0.1761,
-      "z": 0.41,
+      "z": 0.65,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 10.2,
+      "fetch_seconds": 9.6,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -264,7 +264,7 @@
       "z": -0.09,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 0.5,
+      "fetch_seconds": 0.3,
       "failed_sources": [],
       "other_sources_checked": [],
       "note": "official end-of-day series, published with a lag; no free live source; use DXY / EUR/USD / USD/JPY for the live picture"
@@ -280,7 +280,7 @@
       "source": "yahoo:ES=F",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~19 min old)",
+      "status_label": "LIVE (~45 min old)",
       "value": 7275.0,
       "value_time_et": "2026-12-09T16:59-05:00",
       "basis": "last trade",
@@ -293,7 +293,7 @@
       "z": 0.12,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 10.8,
+      "fetch_seconds": 11.8,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -309,7 +309,7 @@
       "source": "yahoo:NQ=F",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~19 min old)",
+      "status_label": "LIVE (~45 min old)",
       "value": 26928.0,
       "value_time_et": "2026-12-09T16:59-05:00",
       "basis": "last trade",
@@ -322,7 +322,7 @@
       "z": 0.35,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 11.3,
+      "fetch_seconds": 11.9,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -338,7 +338,7 @@
       "source": "yahoo:RTY=F",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~19 min old)",
+      "status_label": "LIVE (~45 min old)",
       "value": 2739.899902,
       "value_time_et": "2026-12-09T16:59-05:00",
       "basis": "last trade",
@@ -351,7 +351,7 @@
       "z": 0.53,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 11.1,
+      "fetch_seconds": 11.0,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -376,7 +376,7 @@
       "z": 0.01,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 11.4,
+      "fetch_seconds": 11.5,
       "failed_sources": [],
       "other_sources_checked": [
         "fred:SP500 (official value for 2026-12-08 (not live))"
@@ -403,7 +403,7 @@
       "z": 0.26,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 11.7,
+      "fetch_seconds": 11.6,
       "failed_sources": [],
       "other_sources_checked": [
         "fred:NASDAQ100 (official value for 2026-12-08 (not live))"
@@ -430,7 +430,7 @@
       "z": 0.48,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 12.0,
+      "fetch_seconds": 11.9,
       "failed_sources": [],
       "other_sources_checked": [],
       "note": "cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures)"
@@ -455,7 +455,7 @@
       "z": -0.34,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 12.6,
+      "fetch_seconds": 12.5,
       "failed_sources": [
         "cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.1s)"
       ],
@@ -470,7 +470,7 @@
       "group": "vol",
       "status": "failed",
       "failed_sources": [
-        "yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (6.5s)"
+        "yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (7.6s)"
       ],
       "flag": false,
       "note": "futures price, not the same number as spot VIX"
@@ -482,7 +482,7 @@
       "source": "yahoo:CL=F",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~19 min old)",
+      "status_label": "LIVE (~45 min old)",
       "value": 82.349998,
       "value_time_et": "2026-12-09T16:59-05:00",
       "basis": "last trade",
@@ -495,7 +495,7 @@
       "z": 0.03,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 7.9,
+      "fetch_seconds": 5.3,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -507,7 +507,7 @@
       "source": "yahoo:BZ=F",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~24 min old)",
+      "status_label": "LIVE (~50 min old)",
       "value": 88.129997,
       "value_time_et": "2026-12-09T16:54-05:00",
       "basis": "last trade",
@@ -520,7 +520,7 @@
       "z": -1.1,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 7.2,
+      "fetch_seconds": 6.5,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -536,7 +536,7 @@
       "source": "yahoo:GC=F",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~19 min old)",
+      "status_label": "LIVE (~45 min old)",
       "value": 3858.800049,
       "value_time_et": "2026-12-09T16:59-05:00",
       "basis": "last trade",
@@ -549,7 +549,7 @@
       "z": 0.88,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 8.2,
+      "fetch_seconds": 7.5,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -565,7 +565,7 @@
       "source": "yahoo:HG=F",
       "experimental_source": true,
       "live": true,
-      "status_label": "LIVE (~19 min old)",
+      "status_label": "LIVE (~45 min old)",
       "value": 5.6905,
       "value_time_et": "2026-12-09T16:59-05:00",
       "basis": "last trade",
@@ -578,7 +578,7 @@
       "z": 1.77,
       "flag": false,
       "status": "ok",
-      "fetch_seconds": 8.4,
+      "fetch_seconds": 7.7,
       "failed_sources": [],
       "other_sources_checked": [],
       "z_note": "live move vs prior close, scored against full-day volatility (approximate)"
@@ -590,30 +590,30 @@
       "group": "crypto",
       "status": "ok",
       "errors": [],
-      "price": 50176.44,
+      "price": 50233.9,
       "price_source": "coinbase:BTC-USD",
-      "change_24h_pct": 5.576,
-      "z": 1.19,
+      "change_24h_pct": 5.697,
+      "z": 1.23,
       "flag": false,
       "note": "z compares a rolling 24h change with daily-close volatility; approximate",
       "perps": {
         "kraken": {
           "symbol": "PF_XBTUSD",
           "funding_rate_raw": -0.292427862723,
-          "funding_rate_prediction_raw": 0.116454940875,
-          "open_interest": 2474.5761,
-          "mark_price": 50161.02781243694,
+          "funding_rate_prediction_raw": -0.988074580056375,
+          "open_interest": 2475.1168,
+          "mark_price": 50228.10256233968,
           "units_note": "funding field units UNVERIFIED; do not interpret until confirmed",
-          "oi_change_pct_vs_prev_snapshot": 9.66,
-          "prev_snapshot_utc": "2026-12-08T20:18:25+00:00"
+          "oi_change_pct_vs_prev_snapshot": 0.02,
+          "prev_snapshot_utc": "2026-12-09T22:18:07+00:00"
         },
         "hyperliquid": {
-          "funding_rate_raw": "0.0000125",
-          "open_interest": "43457.2056600001",
-          "mark_price": "50154.0",
+          "funding_rate_raw": "0.0000112802",
+          "open_interest": "43361.1319800001",
+          "mark_price": "50220.0",
           "units_note": "funding believed to be an hourly fraction; UNVERIFIED",
-          "oi_change_pct_vs_prev_snapshot": -6.67,
-          "prev_snapshot_utc": "2026-12-08T20:18:25+00:00"
+          "oi_change_pct_vs_prev_snapshot": -0.22,
+          "prev_snapshot_utc": "2026-12-09T22:18:07+00:00"
         }
       }
     },
@@ -622,30 +622,30 @@
       "group": "crypto",
       "status": "ok",
       "errors": [],
-      "price": 1506.25,
+      "price": 1507.43,
       "price_source": "coinbase:ETH-USD",
-      "change_24h_pct": 5.052,
-      "z": 1.21,
+      "change_24h_pct": 5.135,
+      "z": 1.23,
       "flag": false,
       "note": "z compares a rolling 24h change with daily-close volatility; approximate",
       "perps": {
         "kraken": {
           "symbol": "PF_ETHUSD",
           "funding_rate_raw": 0.005653132195749499,
-          "funding_rate_prediction_raw": 0,
-          "open_interest": 26483.442,
-          "mark_price": 1505.20490078146,
+          "funding_rate_prediction_raw": -0.02123665399375,
+          "open_interest": 26424.687,
+          "mark_price": 1507.16493366269,
           "units_note": "funding field units UNVERIFIED; do not interpret until confirmed",
-          "oi_change_pct_vs_prev_snapshot": 4.28,
-          "prev_snapshot_utc": "2026-12-08T20:18:25+00:00"
+          "oi_change_pct_vs_prev_snapshot": -0.22,
+          "prev_snapshot_utc": "2026-12-09T22:18:07+00:00"
         },
         "hyperliquid": {
-          "funding_rate_raw": "-0.0000136086",
-          "open_interest": "748873.1282000003",
-          "mark_price": "1504.7",
+          "funding_rate_raw": "-0.0000123115",
+          "open_interest": "747249.9546000005",
+          "mark_price": "1506.6",
           "units_note": "funding believed to be an hourly fraction; UNVERIFIED",
-          "oi_change_pct_vs_prev_snapshot": -3.79,
-          "prev_snapshot_utc": "2026-12-08T20:18:25+00:00"
+          "oi_change_pct_vs_prev_snapshot": -0.22,
+          "prev_snapshot_utc": "2026-12-09T22:18:07+00:00"
         }
       }
     }
@@ -655,9 +655,9 @@
   "rows_live": 13,
   "rows_failed": 2,
   "errors": [
-    "yahoo:SR3=F -> no prior close before the current session (8.9s)",
+    "yahoo:SR3=F -> no prior close before the current session (13.1s)",
     "cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.1s)",
-    "yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (6.5s)"
+    "yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (7.6s)"
   ],
-  "fetch_seconds_total": 18.5
+  "fetch_seconds_total": 17.9
 }
