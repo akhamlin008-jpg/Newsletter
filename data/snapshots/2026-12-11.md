@@ -1,4 +1,4 @@
-# Data snapshot 2026-12-11 19:23 EST
+# Data snapshot 2026-12-11 19:46 EST
 
 Machine-generated. Numbers here are the only numbers the letter may use.
 
@@ -14,7 +14,7 @@ Status: LIVE = a trade within the last 60 min (free feeds are typically ~10-15 m
 | 10-year real yield (TIPS) | FAILED | | | | | | fred:DFII10 -> TimeoutError: The read operation timed out (17.1s) |
 | 10-year breakeven inflation | FAILED | | | | | | fred:T10YIE -> TimeoutError: The read operation timed out (17.1s) |
 | SOFR | 4.150 | 12-10 close | official value for 2026-12-10 (not live) | +24.00 bp (vs 2026-12-09) | n/a |  | nyfed:SOFR |
-| 3M SOFR futures implied rate (front) | FAILED | | | | | | yahoo:SR3=F -> no prior close before the current session (6.3s) |
+| 3M SOFR futures implied rate (front) | FAILED | | | | | | yahoo:SR3=F -> no prior close before the current session (6.4s) |
 | US dollar index (DXY) | 105.493 | 12-11 16:59 | not trading now; last trade 12-11 16:59 ET | -0.17 % (vs 2026-12-10) | -0.45 |  | yahoo:DX-Y.NYB (unofficial feed) |
 | USD/JPY | 161.370 | 12-11 16:59 | not trading now; last trade 12-11 16:59 ET | +0.17 % (vs 2026-12-10) | 0.57 |  | yahoo:JPY=X (unofficial feed) |
 | EUR/USD | 1.079 | 12-11 17:29 | not trading now; last trade 12-11 17:29 ET | -0.93 % (vs 2026-12-10) | -2.96 | **YES** | yahoo:EURUSD=X (unofficial feed) |
@@ -34,62 +34,62 @@ Status: LIVE = a trade within the last 60 min (free feeds are typically ~10-15 m
 
 ## Row notes
 
-- **US 2-year yield**: fell back after: fred:DGS2 -> TimeoutError: The read operation timed out (42.5s); history fred:DGS2 -> TimeoutError: The read operation timed out
-- **US 10-year yield**: fell back after: yahoo:10Y=F -> no prior close before the current session (9.0s); fred:DGS10 -> TimeoutError: The read operation timed out (39.0s); history fred:DGS10 -> TimeoutError: The read operation timed out
+- **US 2-year yield**: fell back after: fred:DGS2 -> TimeoutError: The read operation timed out (42.3s); history fred:DGS2 -> TimeoutError: The read operation timed out
+- **US 10-year yield**: fell back after: yahoo:10Y=F -> no prior close before the current session (9.2s); fred:DGS10 -> TimeoutError: The read operation timed out (38.8s); history fred:DGS10 -> TimeoutError: The read operation timed out
 - **2s10s spread (10Y minus 2Y)**: fell back after: history fred:T10Y2Y -> TimeoutError: The read operation timed out
 - **10-year real yield (TIPS)**: official end-of-day series, published with a lag; no free live source
 - **10-year breakeven inflation**: official end-of-day series, published with a lag; no free live source
-- **SOFR**: NY Fed publishes ~8:00 AM ET for the prior business day; before that, the latest is the previous day's; fell back after: fred:SOFR -> TimeoutError: The read operation timed out (17.0s); history fred:SOFR -> TimeoutError: The read operation timed out
+- **SOFR**: NY Fed publishes ~8:00 AM ET for the prior business day; before that, the latest is the previous day's; fell back after: fred:SOFR -> TimeoutError: The read operation timed out (17.1s); history fred:SOFR -> TimeoutError: The read operation timed out
 - **3M SOFR futures implied rate (front)**: 100 minus futures price; forward-looking proxy for SOFR
-- **US dollar index (DXY)**: fell back after: yahoo:DX=F -> YFTzMissingError: $DX=F: possibly delisted; no timezone found (3.6s)
-- **USD/JPY**: fell back after: fred:DEXJPUS -> TimeoutError: The read operation timed out (27.1s)
-- **EUR/USD**: fell back after: fred:DEXUSEU -> TimeoutError: The read operation timed out (26.7s)
+- **US dollar index (DXY)**: fell back after: yahoo:DX=F -> YFTzMissingError: $DX=F: possibly delisted; no timezone found (3.7s)
+- **USD/JPY**: fell back after: fred:DEXJPUS -> TimeoutError: The read operation timed out (27.0s)
+- **EUR/USD**: fell back after: fred:DEXUSEU -> TimeoutError: The read operation timed out (26.5s)
 - **Broad trade-weighted dollar**: official end-of-day series, published with a lag; no free live source; use DXY / EUR/USD / USD/JPY for the live picture
 - **S&P 500 futures (ES)**: quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open
 - **Nasdaq 100 futures (NQ)**: quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open
 - **Russell 2000 futures (RTY)**: quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open
-- **S&P 500 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); fell back after: fred:SP500 -> TimeoutError: The read operation timed out (20.9s)
-- **Nasdaq 100 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); fell back after: fred:NASDAQ100 -> TimeoutError: The read operation timed out (20.3s)
+- **S&P 500 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); fell back after: fred:SP500 -> TimeoutError: The read operation timed out (20.7s)
+- **Nasdaq 100 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); fell back after: fred:NASDAQ100 -> TimeoutError: The read operation timed out (20.0s)
 - **Russell 2000 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures)
-- **VIX (spot)**: Cboe publishes spot VIX overnight (~3:15-9:25 AM ET); some feeds show only the prior close; fell back after: cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.1s); fred:VIXCLS -> TimeoutError: The read operation timed out (30.5s)
+- **VIX (spot)**: Cboe publishes spot VIX overnight (~3:15-9:25 AM ET); some feeds show only the prior close; fell back after: cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.1s); fred:VIXCLS -> TimeoutError: The read operation timed out (30.2s)
 - **VIX futures (front month)**: futures price, not the same number as spot VIX
-- **WTI crude**: fell back after: fred:DCOILWTICO -> TimeoutError: The read operation timed out (30.5s)
-- **Brent crude**: fell back after: fred:DCOILBRENTEU -> TimeoutError: The read operation timed out (46.6s)
+- **WTI crude**: fell back after: fred:DCOILWTICO -> TimeoutError: The read operation timed out (30.2s)
+- **Brent crude**: fell back after: fred:DCOILBRENTEU -> TimeoutError: The read operation timed out (46.4s)
 - **Gold**: roll check: last completed session: POSSIBLE ROLL on latest change; flag suppressed; the live move vs prior close can't be checked before the cash open (possible rolls in recent history: 2026-12-09, 2026-12-10)
 - **Copper**: roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open
 
 ## Crypto
 
-**BTC**: price 47,284.12, 24h -0.07%, z -0.01
-- kraken: funding (raw, units unverified) -0.31426786469668233, OI 2856.5029, OI change vs prior snapshot -1.19%
-- hyperliquid: funding (raw, units unverified) 0.0000125, OI 45161.86296, OI change vs prior snapshot 4.91%
+**BTC**: price 47,183.94, 24h -0.28%, z -0.06
+- kraken: funding (raw, units unverified) -0.31426786469668233, OI 2871.5579, OI change vs prior snapshot 0.53%
+- hyperliquid: funding (raw, units unverified) 0.0000125, OI 45140.88692, OI change vs prior snapshot -0.05%
 
-**ETH**: price 1,452.57, 24h -0.68%, z -0.16
-- kraken: funding (raw, units unverified) 0.011524428764333816, OI 29153.617, OI change vs prior snapshot 12.97%
-- hyperliquid: funding (raw, units unverified) 0.0000125, OI 760081.4718000005, OI change vs prior snapshot 2.23%
+**ETH**: price 1,451.82, 24h -0.73%, z -0.18
+- kraken: funding (raw, units unverified) 0.011524428764333816, OI 29181.76, OI change vs prior snapshot 0.10%
+- hyperliquid: funding (raw, units unverified) 0.0000125, OI 761978.9771999998, OI change vs prior snapshot 0.25%
 
 
 ## Source errors
 
-- fred:DGS2 -> TimeoutError: The read operation timed out (42.5s)
+- fred:DGS2 -> TimeoutError: The read operation timed out (42.3s)
 - history fred:DGS2 -> TimeoutError: The read operation timed out
-- yahoo:10Y=F -> no prior close before the current session (9.0s)
-- fred:DGS10 -> TimeoutError: The read operation timed out (39.0s)
+- yahoo:10Y=F -> no prior close before the current session (9.2s)
+- fred:DGS10 -> TimeoutError: The read operation timed out (38.8s)
 - history fred:DGS10 -> TimeoutError: The read operation timed out
 - history fred:T10Y2Y -> TimeoutError: The read operation timed out
 - fred:DFII10 -> TimeoutError: The read operation timed out (17.1s)
 - fred:T10YIE -> TimeoutError: The read operation timed out (17.1s)
-- fred:SOFR -> TimeoutError: The read operation timed out (17.0s)
+- fred:SOFR -> TimeoutError: The read operation timed out (17.1s)
 - history fred:SOFR -> TimeoutError: The read operation timed out
-- yahoo:SR3=F -> no prior close before the current session (6.3s)
-- yahoo:DX=F -> YFTzMissingError: $DX=F: possibly delisted; no timezone found (3.6s)
-- fred:DEXJPUS -> TimeoutError: The read operation timed out (27.1s)
-- fred:DEXUSEU -> TimeoutError: The read operation timed out (26.7s)
+- yahoo:SR3=F -> no prior close before the current session (6.4s)
+- yahoo:DX=F -> YFTzMissingError: $DX=F: possibly delisted; no timezone found (3.7s)
+- fred:DEXJPUS -> TimeoutError: The read operation timed out (27.0s)
+- fred:DEXUSEU -> TimeoutError: The read operation timed out (26.5s)
 - fred:DTWEXBGS -> TimeoutError: The read operation timed out (17.1s)
-- fred:SP500 -> TimeoutError: The read operation timed out (20.9s)
-- fred:NASDAQ100 -> TimeoutError: The read operation timed out (20.3s)
+- fred:SP500 -> TimeoutError: The read operation timed out (20.7s)
+- fred:NASDAQ100 -> TimeoutError: The read operation timed out (20.0s)
 - cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.1s)
-- fred:VIXCLS -> TimeoutError: The read operation timed out (30.5s)
+- fred:VIXCLS -> TimeoutError: The read operation timed out (30.2s)
 - yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (0.8s)
-- fred:DCOILWTICO -> TimeoutError: The read operation timed out (30.5s)
-- fred:DCOILBRENTEU -> TimeoutError: The read operation timed out (46.6s)
+- fred:DCOILWTICO -> TimeoutError: The read operation timed out (30.2s)
+- fred:DCOILBRENTEU -> TimeoutError: The read operation timed out (46.4s)
