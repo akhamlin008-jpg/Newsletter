@@ -1,36 +1,36 @@
-# Data snapshot 2026-12-15 22:40 EST
+# Data snapshot 2026-12-16 12:53 EST
 
 Machine-generated. Numbers here are the only numbers the letter may use.
 
-**Flagged groups (top two get commentary):** none
+**Flagged groups (top two get commentary):** dollar (max |z| 2.3)
 
 Status: LIVE = a trade within the last 60 min (free feeds are typically ~10-15 min delayed). Anything else is labeled with the date it refers to.
 
 | Row | Value | Data time (ET) | Status | Change vs prior close | z | Flag | Source |
 |---|---|---|---|---|---|---|---|
-| US 2-year yield | 4.700 | 12-15 22:39 | **LIVE (~1 min old)** | +0.90 bp | n/a |  | cnbc:US2Y (unofficial feed) |
-| US 10-year yield | 4.855 | 12-15 22:40 | **LIVE (~0 min old)** | +1.60 bp | n/a |  | cnbc:US10Y (unofficial feed) |
-| 2s10s spread (10Y minus 2Y) | 0.155 | 12-15 22:39 | **LIVE (~1 min old)** | +0.70 bp | n/a |  | calc: cnbc:US10Y minus cnbc:US2Y (unofficial feed) |
+| US 2-year yield | 4.708 | 12-16 12:52 | **LIVE (~1 min old)** | +1.70 bp | n/a |  | cnbc:US2Y (unofficial feed) |
+| US 10-year yield | 4.903 | 12-16 12:53 | **LIVE (~0 min old)** | +6.40 bp | n/a |  | cnbc:US10Y (unofficial feed) |
+| 2s10s spread (10Y minus 2Y) | 0.195 | 12-16 12:52 | **LIVE (~1 min old)** | +4.70 bp | n/a |  | calc: cnbc:US10Y minus cnbc:US2Y (unofficial feed) |
 | 10-year real yield (TIPS) | FAILED | | | | | | fred:DFII10 -> TimeoutError: The read operation timed out (17.2s) |
 | 10-year breakeven inflation | FAILED | | | | | | fred:T10YIE -> TimeoutError: The read operation timed out (17.2s) |
-| SOFR | 4.140 | 12-14 close | official value for 2026-12-14 (not live) | +1.00 bp (vs 2026-12-11) | n/a |  | nyfed:SOFR |
-| 3M SOFR futures implied rate (front) | 4.585 | 12-15 21:54 | **LIVE (~46 min old)** | +0.00 bp (vs 2026-12-15) | n/a |  | yahoo:SR3=F (unofficial feed) |
-| US dollar index (DXY) | 105.977 | 12-15 22:30 | **LIVE (~10 min old)** | +0.05 % (vs 2026-12-14) | 0.15 |  | yahoo:DX-Y.NYB (unofficial feed) |
-| USD/JPY | 161.956 | 12-15 22:40 | **LIVE (~0 min old)** | +0.34 % (vs 2026-12-14) | 1.15 |  | yahoo:JPY=X (unofficial feed) |
-| EUR/USD | 1.074 | 12-15 22:39 | **LIVE (~1 min old)** | -0.38 % (vs 2026-12-14) | -0.93 |  | yahoo:EURUSD=X (unofficial feed) |
+| SOFR | 4.200 | 12-15 close | official value for 2026-12-15 (not live) | +6.00 bp (vs 2026-12-14) | n/a |  | nyfed:SOFR |
+| 3M SOFR futures implied rate (front) | FAILED | | | | | | yahoo:SR3=F -> no prior close before the current session (5.0s) |
+| US dollar index (DXY) | 106.586 | 12-16 12:43 | **LIVE (~11 min old)** | +0.82 % (vs 2026-12-15) | 2.30 | **YES** | yahoo:DX-Y.NYB (unofficial feed) |
+| USD/JPY | 162.243 | 12-16 12:53 | **LIVE (~1 min old)** | +0.30 % (vs 2026-12-15) | 1.03 |  | yahoo:JPY=X (unofficial feed) |
+| EUR/USD | 1.067 | 12-16 12:52 | **LIVE (~2 min old)** | -0.68 % (vs 2026-12-15) | -1.66 |  | yahoo:EURUSD=X (unofficial feed) |
 | Broad trade-weighted dollar | FAILED | | | | | | fred:DTWEXBGS -> TimeoutError: The read operation timed out (17.2s) |
-| S&P 500 futures (ES) | 6,987.250 | 12-15 22:30 | **LIVE (~10 min old)** | +0.00 % (vs 2026-12-15) | 0.00 |  | yahoo:ES=F (unofficial feed) |
-| Nasdaq 100 futures (NQ) | 26,199.250 | 12-15 22:30 | **LIVE (~10 min old)** | +0.00 % (vs 2026-12-15) | 0.00 |  | yahoo:NQ=F (unofficial feed) |
-| Russell 2000 futures (RTY) | 2,613.600 | 12-15 22:30 | **LIVE (~10 min old)** | +0.01 % (vs 2026-12-15) | 0.01 |  | yahoo:RTY=F (unofficial feed) |
-| S&P 500 index (cash) | 6,893.460 | 12-15 16:00 | not trading now; last trade 12-15 16:00 ET | -1.30 % (vs 2026-12-14) | -0.85 |  | yahoo:^GSPC (unofficial feed) |
-| Nasdaq 100 index (cash) | 25,728.479 | 12-15 16:00 | not trading now; last trade 12-15 16:00 ET | -0.86 % (vs 2026-12-14) | -0.38 |  | yahoo:^NDX (unofficial feed) |
-| Russell 2000 index (cash) | 2,585.552 | 12-15 16:00 | not trading now; last trade 12-15 16:00 ET | -1.34 % (vs 2026-12-14) | -0.92 |  | yahoo:^RUT (unofficial feed) |
-| VIX (spot) | 25.400 | 12-15 16:15 | not trading now; last trade 12-15 16:15 ET | +0.79 pts (vs 2026-12-14) | 0.25 |  | yahoo:^VIX (unofficial feed) |
-| VIX futures (front month) | FAILED | | | | | | yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (0.9s) |
-| WTI crude | 76.630 | 12-15 22:30 | **LIVE (~10 min old)** | +0.00 % (vs 2026-12-15) | 0.00 |  | yahoo:CL=F (unofficial feed) |
-| Brent crude | 82.490 | 12-15 22:29 | **LIVE (~11 min old)** | +0.00 % (vs 2026-12-15) | 0.00 |  | yahoo:BZ=F (unofficial feed) |
-| Gold | 3,700.600 | 12-15 22:30 | **LIVE (~10 min old)** | +0.00 % (vs 2026-12-15) | 0.00 |  | yahoo:GC=F (unofficial feed) |
-| Copper | 5.341 | 12-15 22:30 | **LIVE (~10 min old)** | +0.00 % (vs 2026-12-15) | 0.00 |  | yahoo:HG=F (unofficial feed) |
+| S&P 500 futures (ES) | 7,003.000 | 12-16 12:43 | **LIVE (~11 min old)** | +1.51 % (vs 2026-12-15) | 1.01 |  | yahoo:ES=F (unofficial feed) |
+| Nasdaq 100 futures (NQ) | 26,302.250 | 12-16 12:43 | **LIVE (~11 min old)** | +2.15 % (vs 2026-12-15) | 0.99 |  | yahoo:NQ=F (unofficial feed) |
+| Russell 2000 futures (RTY) | 2,614.200 | 12-16 12:43 | **LIVE (~11 min old)** | +0.99 % (vs 2026-12-15) | 0.68 |  | yahoo:RTY=F (unofficial feed) |
+| S&P 500 index (cash) | 6,945.440 | 12-16 12:53 | **LIVE (~1 min old)** | +0.75 % (vs 2026-12-15) | 0.50 |  | yahoo:^GSPC (unofficial feed) |
+| Nasdaq 100 index (cash) | 26,044.326 | 12-16 12:53 | **LIVE (~1 min old)** | +1.23 % (vs 2026-12-15) | 0.56 |  | yahoo:^NDX (unofficial feed) |
+| Russell 2000 index (cash) | 2,594.417 | 12-16 12:38 | **LIVE (~16 min old)** | +0.34 % (vs 2026-12-15) | 0.24 |  | yahoo:^RUT (unofficial feed) |
+| VIX (spot) | 24.140 | 12-16 12:38 | **LIVE (~16 min old)** | -1.26 pts (vs 2026-12-15) | -0.41 |  | yahoo:^VIX (unofficial feed) |
+| VIX futures (front month) | FAILED | | | | | | yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (1.9s) |
+| WTI crude | 78.380 | 12-16 12:43 | **LIVE (~11 min old)** | +3.02 % (vs 2026-12-15) | 1.13 |  | yahoo:CL=F (unofficial feed) |
+| Brent crude | 84.650 | 12-16 12:43 | **LIVE (~11 min old)** | +1.78 % (vs 2026-12-15) | 0.66 |  | yahoo:BZ=F (unofficial feed) |
+| Gold | 3,645.500 | 12-16 12:43 | **LIVE (~11 min old)** | -2.48 % (vs 2026-12-15) | -1.42 |  | yahoo:GC=F (unofficial feed) |
+| Copper | 5.299 | 12-16 12:43 | **LIVE (~11 min old)** | +1.06 % (vs 2026-12-15) | 0.56 |  | yahoo:HG=F (unofficial feed) |
 
 ## Row notes
 
@@ -45,28 +45,28 @@ Status: LIVE = a trade within the last 60 min (free feeds are typically ~10-15 m
 - **USD/JPY**: live move vs prior close, scored against full-day volatility (approximate)
 - **EUR/USD**: live move vs prior close, scored against full-day volatility (approximate)
 - **Broad trade-weighted dollar**: official end-of-day series, published with a lag; no free live source; use DXY / EUR/USD / USD/JPY for the live picture
-- **S&P 500 futures (ES)**: live move vs prior close, scored against full-day volatility (approximate); quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: POSSIBLE ROLL on latest change; flag suppressed; the live move vs prior close can't be checked before the cash open (possible rolls in recent history: 2026-12-15)
-- **Nasdaq 100 futures (NQ)**: live move vs prior close, scored against full-day volatility (approximate); quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: POSSIBLE ROLL on latest change; flag suppressed; the live move vs prior close can't be checked before the cash open (possible rolls in recent history: 2026-12-15)
-- **Russell 2000 futures (RTY)**: live move vs prior close, scored against full-day volatility (approximate); quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: POSSIBLE ROLL on latest change; flag suppressed; the live move vs prior close can't be checked before the cash open (possible rolls in recent history: 2026-12-15)
-- **S&P 500 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); fell back after: fred:SP500 -> TimeoutError: The read operation timed out (24.1s)
-- **Nasdaq 100 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); fell back after: fred:NASDAQ100 -> TimeoutError: The read operation timed out (24.0s)
-- **Russell 2000 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures)
-- **VIX (spot)**: Cboe publishes spot VIX overnight (~3:15-9:25 AM ET); some feeds show only the prior close; fell back after: cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.2s); fred:VIXCLS -> TimeoutError: The read operation timed out (39.3s)
+- **S&P 500 futures (ES)**: live move vs prior close, scored against full-day volatility (approximate); quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open
+- **Nasdaq 100 futures (NQ)**: live move vs prior close, scored against full-day volatility (approximate); quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open
+- **Russell 2000 futures (RTY)**: live move vs prior close, scored against full-day volatility (approximate); quarterly roll window: roll date 2026-12-10, expiry 2026-12-18; a jump may be the contract switch; roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open
+- **S&P 500 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); live move vs prior close, scored against full-day volatility (approximate)
+- **Nasdaq 100 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); live move vs prior close, scored against full-day volatility (approximate)
+- **Russell 2000 index (cash)**: cash index is only calculated 9:30-16:00 ET; before the open this is the prior close (use futures); live move vs prior close, scored against full-day volatility (approximate)
+- **VIX (spot)**: Cboe publishes spot VIX overnight (~3:15-9:25 AM ET); some feeds show only the prior close; live move vs prior close, scored against full-day volatility (approximate); fell back after: cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.1s)
 - **VIX futures (front month)**: futures price, not the same number as spot VIX
 - **WTI crude**: live move vs prior close, scored against full-day volatility (approximate)
 - **Brent crude**: live move vs prior close, scored against full-day volatility (approximate)
-- **Gold**: live move vs prior close, scored against full-day volatility (approximate); roll check: last completed session: latest change not checkable (reference has no close for that date yet); the live move vs prior close can't be checked before the cash open (possible rolls in recent history: 2026-12-09, 2026-12-10)
-- **Copper**: live move vs prior close, scored against full-day volatility (approximate); roll check: last completed session: latest change not checkable (reference has no close for that date yet); the live move vs prior close can't be checked before the cash open
+- **Gold**: live move vs prior close, scored against full-day volatility (approximate); roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open (possible rolls in recent history: 2026-12-09, 2026-12-10)
+- **Copper**: live move vs prior close, scored against full-day volatility (approximate); roll check: last completed session: ok; the live move vs prior close can't be checked before the cash open
 
 ## Crypto
 
-**BTC**: price 44,765.78, 24h -0.83%, z -0.19
-- kraken: funding (raw, units unverified) -0.604222312175, OI 3028.9238, OI change vs prior snapshot 0.23%
-- hyperliquid: funding (raw, units unverified) -0.0000061461, OI 45022.15518, OI change vs prior snapshot 0.39%
+**BTC**: price 42,772.89, 24h -4.89%, z -1.11
+- kraken: funding (raw, units unverified) 1.125062162158125, OI 3229.417, OI change vs prior snapshot 6.62%
+- hyperliquid: funding (raw, units unverified) 0.0000125, OI 46939.84424, OI change vs prior snapshot 4.26%
 
-**ETH**: price 1,400.44, 24h 1.49%, z 0.38
-- kraken: funding (raw, units unverified) 0.0230160110247912, OI 30232.052, OI change vs prior snapshot -0.12%
-- hyperliquid: funding (raw, units unverified) 0.0000125, OI 767780.4572000001, OI change vs prior snapshot 0.13%
+**ETH**: price 1,314.62, 24h -5.44%, z -1.39
+- kraken: funding (raw, units unverified) -0.00253193075625, OI 26120.021, OI change vs prior snapshot -13.60%
+- hyperliquid: funding (raw, units unverified) 0.0000125, OI 792682.1113999994, OI change vs prior snapshot 3.24%
 
 
 ## Source errors
@@ -78,9 +78,7 @@ Status: LIVE = a trade within the last 60 min (free feeds are typically ~10-15 m
 - fred:T10YIE -> TimeoutError: The read operation timed out (17.2s)
 - fred:SOFR -> TimeoutError: The read operation timed out (34.0s)
 - history fred:SOFR -> TimeoutError: The read operation timed out
+- yahoo:SR3=F -> no prior close before the current session (5.0s)
 - fred:DTWEXBGS -> TimeoutError: The read operation timed out (17.2s)
-- fred:SP500 -> TimeoutError: The read operation timed out (24.1s)
-- fred:NASDAQ100 -> TimeoutError: The read operation timed out (24.0s)
-- cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.2s)
-- fred:VIXCLS -> TimeoutError: The read operation timed out (39.3s)
-- yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (0.9s)
+- cboe:VIX -> HTTPError: HTTP Error 403: Forbidden (0.1s)
+- yahoo:VX=F -> YFTzMissingError: $VX=F: possibly delisted; no timezone found (1.9s)
