@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-21T17:51+00:00",
+ "generated_utc": "2026-12-22T14:55+00:00",
  "errors": {},
  "sentry": {
   "as_of": "2026-12-18T16:48",
-  "hours_old": 73.1,
+  "hours_old": 94.1,
   "names": 503,
   "stale_prices": 8,
   "top20_composite": [
@@ -1102,7 +1102,7 @@
  },
  "arbitrage": {
   "as_of": "2026-12-18T16:48:52+00:00",
-  "hours_old": 73.0,
+  "hours_old": 94.1,
   "top_pair_dislocations": [
    {
     "a": "PWR",
@@ -1223,12 +1223,12 @@
   }
  },
  "es_meanrev": {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "verdict": "NO-TRADE",
-  "rsi2": 93.91,
+  "rsi2": 96.57,
   "rsi2_threshold": 15,
   "down3": false,
-  "close": 7373.0,
-  "generated_utc": "2026-12-19T01:56:08+00:00"
+  "close": 7421.0,
+  "generated_utc": "2026-12-22T03:43:13+00:00"
  }
 }
