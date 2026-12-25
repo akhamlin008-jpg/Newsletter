@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-25T14:40+00:00",
+ "generated_utc": "2026-12-25T15:08+00:00",
  "errors": {},
  "sentry": {
   "as_of": "2026-12-23T17:51",
-  "hours_old": 44.8,
+  "hours_old": 45.3,
   "names": 503,
   "stale_prices": 8,
   "top20_composite": [
@@ -1102,7 +1102,7 @@
  },
  "arbitrage": {
   "as_of": "2026-12-23T17:51:21+00:00",
-  "hours_old": 44.8,
+  "hours_old": 45.3,
   "top_pair_dislocations": [
    {
     "a": "PWR",
